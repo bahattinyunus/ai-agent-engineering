@@ -1,6 +1,3 @@
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ﻿# Yapay Zeka Ajan Mühendisliği (`yapay-zeka-ajan-muhendisligi`)
 
 Tek seferlik prompt-yanıt yaklaşımlarından **hedef odaklı, araç kullanan, kendi kendini denetleyen ajan ve çoklu ajan (multi-agent) sistemlerine** geçişi ele alan açık kaynaklı eğitim ve mühendislik rehberi.
